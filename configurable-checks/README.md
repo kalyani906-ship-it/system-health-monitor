@@ -1,4 +1,4 @@
-# Week 2: Configurable Checks
+# Configurable Checks
 
 Each health check is a class that returns OK, WARN or FAIL. Thresholds are set in `config.json`.
 

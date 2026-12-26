@@ -1,7 +1,6 @@
-# System Health Snapshot
-Prints disk space, folder size and the 5 largest files, and logs a one-line summary to `health_log.txt`.
+# System Health Monitor
 
-## Run
-    python monitor.py
+A Python tool that checks disk space, folder size and large files.
 
-Enter a folder path, or press Enter to scan the current folder. Uses only the Python standard library.
+- `basic-snapshot`: single script that prints a report and keeps a log
+- `configurable-checks`: class-based checks with JSON settings and run history
